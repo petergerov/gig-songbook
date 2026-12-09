@@ -2,6 +2,35 @@
 
 What's new in each version of Gig Songbook.
 
+## 1.4.5
+
+- Find Chords Online: in Songs, tap +, search for a song, open its chords and tap Import. The song comes in with title and artist, chords over the words and section names like [Chorus] — ready to transpose, with chord diagrams.
+
+## 1.4.4
+
+- Light or dark, your choice: Settings → Appearance sets System, Light or Dark for this device. System follows the iPhone or iPad setting, as before. On stage, the performance screens stay dark either way.
+- Guitar chord variations: tapping a chord now shows more of the grips guitarists actually use — the common open-position alternatives first, then barre and mid-neck shapes up to the 14th fret. The standard shapes come first, other playable grips follow under More voicings, and shapes higher up the neck are gone.
+
+## 1.4.3
+
+- Every way to add a song now sits behind the +: New Song, Find Lyrics Online, and separate imports for lyrics, audio, PDF scores and exported songs. A PDF picked as lyrics asks whether it's text or sheet music.
+- Empty Songs and Setlists screens show what you can do next — add a song, import, or load the demo set.
+- On stage, every control in the top bar has its name underneath, and the key control shows the key the song sounds in — F#m instead of ♩+2. Song rows and the song page show it too: Key: Em → F#m instead of an orange +2.
+- One word for playing: Play All in the song library (Play 12 when you've searched or filtered — exactly the songs on screen), Play Set and Play from here in setlists. Searching while you play from the library now also finds labels and notes, like the library itself.
+- A song's page has Add to Setlist, and the setlists it's in open with a tap. Opened from a setlist, it has Play from Here, which starts the set at that song.
+- Setlists have one labeled menu for editing, locking and exporting. A locked setlist says what the lock does and can be unlocked right there. Save As is now Duplicate, and setlist rows say in words when a set isn't ready to play offline or is still loading.
+- Exports ask before they start, since recordings, score pages and stems can take a few minutes, and the setlist exports show that they're working.
+- When a button can't act right now, it tells you why — changing songs while one plays, or changing the key in a locked setlist. Play Set also explains, the first time, how to bring the hidden controls back.
+- Export Stems is now Separate Stems, the same as in the song editor.
+- Fixed: setlists no longer flicker in Edit mode while files download, and Add to Setlist on a song's page opens full height, readable over dark lyrics.
+
+## 1.4.2
+
+- Cooler realtime stems: on-device separation now eases off when enough audio is already buffered, and when the iPhone is warm or Low Power Mode is on — so it doesn't keep running at full power for the whole song.
+- Tidier Settings: labels now have their own page — Settings → Labels → Manage Labels — where you add, reorder and delete them, and a deleted label can be brought back with Undo for a few seconds.
+- MIDI Control has its own MIDI section in Settings.
+- Section explanations now sit behind a small ⓘ next to each heading, so Settings is shorter to scroll through. Tap it to read what a section does.
+
 ## 1.4.1
 
 - New: Gig Songbook inside Loopy Pro. Add the MIDI plugin Gig Songbook in Loopy Pro, or another AUv3 host, and your lyrics and chords appear right in its window — all songs, or a setlist with its sections, transposed the way you set them.

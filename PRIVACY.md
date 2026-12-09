@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: October 2026**
+**Last updated: December 2026**
 
 ## Data Collection
 
@@ -18,17 +18,22 @@ You can disable iCloud sync at any time in your device's Settings → Apple Acco
 
 The app does not use analytics, advertising SDKs, crash reporting services, or any third-party tracking.
 
-Chord diagram images are fetched from a public GitHub repository solely to render chord fingerings on-screen. No personal data is included in these requests.
+Chord diagrams are drawn on your device; no network request is made for them.
 
 The app makes the following outbound network requests, all of which are user-initiated:
 
 | Request | When | Data sent | Service |
 |---|---|---|---|
-| Lyrics lookup | Tapping "Fetch Lyrics" in the song editor | Song title and artist name | `api.lyrics.ovh` |
-| Lyrics lookup (fallback) | Tapping "Fetch Lyrics" in the song editor | Song title and artist name | `lrclib.net` |
-| Chord diagram images | Opening the chord panel in performance mode | Chord symbol | Public GitHub repository |
+| Online Song Catalog | Searching in Songs → + → Find Lyrics Online | Your search text | `lrclib.net` |
+| Song identification and timed lyrics | "Auto Sync via Shazam", attaching an audio file without title/artist, "Resolve via Shazam" when importing audio | A short audio fingerprint, then song title and artist | Apple ShazamKit, `lrclib.net` |
+| Find Chords Online | Searching in Songs → + → Find Chords Online | Your search text; the pages you open are loaded from the chord site you chose, as in a web browser | The chord site chosen in Settings → Chord Sites |
+| Stem separation model | First use of stem separation (one-time download) | None | Public GitHub repository |
+| Demo setlist | Loading the demo setlist | None | Public GitHub repository |
+| Send Feedback | Tapping Submit in Settings → Send Feedback | What you write, plus app version, device model and iOS version | GitHub (posted as an issue in the app's **public** repository, visible to anyone) |
 
-No personal information (name, email, location, device ID, etc.) is ever included in any of these requests.
+Find Chords Online shows chord sites in an in-app browser. While you browse there, the site you visit receives what any website receives from a browser (such as your IP address and its own cookies) and its own privacy policy applies. Requests to ad networks and trackers are blocked in this browser. The app reads a page's text only when you tap Import.
+
+No personal information (name, email, location, device ID, etc.) is ever included in any of these requests. Feedback is public: don't put personal details into it.
 
 ## In-App Purchases
 

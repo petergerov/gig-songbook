@@ -37,7 +37,7 @@
         "name": "What happens when I tap a song — can I view it without editing it?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Tapping a song in the library opens a read-only song view: key, BPM, duration, labels, an inline audio preview, swipeable score pages, and a stage-styled lyrics and chords preview — nothing can change by accident while browsing. Edit and Rehearse are one tap away, and long-pressing a song in the library offers quick Rehearse, Edit, and Add to Setlist actions. Inside a setlist, tapping a song instead starts the performance from that song."
+          "text": "Yes. Tapping a song in the library opens a read-only song view: key, BPM, duration, labels, an inline audio preview, swipeable score pages, and a stage-styled lyrics and chords preview — nothing can change by accident while browsing. Edit, Play and Add to Setlist are one tap away, and long-pressing a song in the library offers quick Play, Edit, and Add to Setlist actions. Inside a setlist, tapping a song opens the same view with Play from Here, which starts the set at that song; the play button on each row does the same."
         }
       },
       {
@@ -61,7 +61,7 @@
         "name": "Can I see which setlists a song is used in?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Open any song and scroll to the end of the read-only song view: an In Setlists section lists every setlist containing the song, with date, venue, and a lock badge for locked setlists."
+          "text": "Yes. Open any song and scroll to the end of the read-only song view: an In Setlists section lists every setlist containing the song, with date, venue, and a lock badge for locked setlists. Tap one to open it."
         }
       },
       {
@@ -141,12 +141,12 @@
         "name": "Does Gig Songbook support 6-stem separation with guitar and piano?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Each layout is separate — a song exported as 6 stems is played as 6 stems, since its \"other\" track has guitar and piano taken out of it, and the app offers only the layouts you have exported. Alongside the 2-stem and 4-stem layouts, Gig Songbook can split a track into 6 stems — Drums, Bass, Other, Vocals, Guitar, and Piano — using a separate on-device AI model (about 123 MB, downloaded the first time you use it). It supports the same realtime playback, mixer, and offline export as the other stem layouts, on the same devices."
+          "text": "Yes. Each layout is separate — a song separated into 6 stems is played as 6 stems, since its \"other\" track has guitar and piano taken out of it, and the app offers only the layouts you have saved. Alongside the 2-stem and 4-stem layouts, Gig Songbook can split a track into 6 stems — Drums, Bass, Other, Vocals, Guitar, and Piano — using a separate on-device AI model (about 123 MB, downloaded the first time you use it). It supports the same realtime playback, mixer, and saved stems as the other stem layouts, on the same devices."
         }
       },
       {
         "@type": "Question",
-        "name": "Do exported stems stay in sync when I play them back?",
+        "name": "Do saved stems stay in sync when I play them back?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Yes. Once stems are saved to disk, playback keeps the parts locked together on a single timeline — including after you quit the app and open the song again. Soft or smeared sounding separation is usually the AI mix quality, not the player drifting apart."
@@ -182,6 +182,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Yes. During realtime playback you can seek freely within the audio that has already been separated, and when the song plays through to the end you can jump back and replay it instantly — the separated audio stays ready in memory, so no new separation run is needed until you switch songs or stop playback."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why does my iPhone get warm during realtime stem separation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Realtime stems run an on-device AI model, so some warmth is normal while separation is catching up. From version 1.4.2 the app eases off when enough audio is already buffered, and when iOS reports the device is warm or Low Power Mode is on — so it does not keep the processor at full power for the whole song. A short warm-up at the start is still expected; tap Separate Stems once if you want cooler playback afterwards from saved files."
         }
       },
       {
@@ -250,6 +258,14 @@
       },
       {
         "@type": "Question",
+        "name": "Can I import a song's chords from the web?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, with Pro (free for the first 7 days). In Songs, tap + and choose Find Chords Online, search for a song, open its chords and tap Import. The song comes in with title and artist, the chords over the words and section names like [Chorus] — ready to transpose, with chord diagrams. Notes, tabs and comments from the page are left out. Nothing is read from the page until you tap Import, and you check the song before saving it. Choose which chord sources are listed in Settings → Chord Sites."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "Does Gig Songbook remember whether a song shows score images or text lyrics?",
         "acceptedAnswer": {
           "@type": "Answer",
@@ -261,7 +277,7 @@
         "name": "Can I add a song to a setlist from my song library?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Swipe or long-press any song in the Songs tab and choose Add to Setlist. A picker lists your setlists with their song counts and a checkmark where the song already appears; tap a setlist to add the song and tap again to remove it, across as many setlists as you like. Choose New Setlist… to create one on the spot and add the song to it. Locked setlists are shown but protected from changes."
+          "text": "Yes. Open a song and tap Add to Setlist — or swipe or long-press it in the Songs tab. A picker lists your setlists with their song counts and a checkmark where the song already appears; tap a setlist to add the song and tap again to remove it, across as many setlists as you like. Choose New Setlist… to create one on the spot and add the song to it. Locked setlists are shown but protected from changes."
         }
       },
       {
@@ -269,7 +285,7 @@
         "name": "Can I duplicate a setlist in Gig Songbook?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Long-press a setlist in the Setlists tab and choose Save As… to create a full copy — useful when a new gig reuses most of an existing set. The same long-press menu also lets you Edit the setlist or Lock and Unlock it without opening it."
+          "text": "Yes. Long-press a setlist in the Setlists tab and choose Duplicate to create a full copy — useful when a new gig reuses most of an existing set. The same long-press menu also has Edit Name, Venue & Date and Lock Setlist / Unlock Setlist, without opening it."
         }
       },
       {
@@ -285,7 +301,7 @@
         "name": "Can I change songs and scroll with a MIDI pedal?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, with Pro (free for the first 7 days). In Settings → MIDI Control, tap Learn next to Next Song, Previous Song, Scroll Down or Scroll Up and press the pedal, key or button you want to use. In Performance and Rehearse it then changes songs, scrolls the lyrics a page at a time, or turns score pages. Program Change n opens song n+1 of the setlist. USB and network MIDI devices connect on their own; Bluetooth MIDI pedals pair on the same screen. The Loopy Pro plugin follows the same settings."
+          "text": "Yes, with Pro (free for the first 7 days). In Settings → MIDI Control, tap Learn next to Next Song, Previous Song, Scroll Down or Scroll Up and press the pedal, key or button you want to use. While a song or a set plays, it then changes songs, scrolls the lyrics a page at a time, or turns score pages. Program Change n opens song n+1 of the setlist. USB and network MIDI devices connect on their own; Bluetooth MIDI pedals pair on the same screen. The Loopy Pro plugin follows the same settings."
         }
       },
       {
@@ -665,7 +681,7 @@
       <summary class="faq-q">What happens when I tap a song — can I view it without editing it?</summary>
       <div class="faq-a">
         <p><strong>Yes.</strong> Tapping a song in your library opens a <strong>read-only song view</strong>, like a contact card: key, BPM, duration and labels at a glance, an inline audio preview, swipeable score pages (when the song uses the image view), a stage-styled lyrics &amp; chords preview, and when (and on which device) the song was last edited. Nothing can change by accident while you browse.</p>
-        <p>From there, <strong>Edit</strong> sits in the toolbar and <strong>Rehearse</strong> launches with one tap. In a hurry? <strong>Long-press</strong> a song in the library for instant <strong>Rehearse</strong>, <strong>Edit</strong>, and <strong>Add to Setlist</strong> actions. Inside a setlist, tapping a song row instead <strong>starts the performance right from that song</strong>.</p>
+        <p>From there, <strong>Edit</strong> sits in the toolbar, and <strong>Play</strong> and <strong>Add to Setlist</strong> are one tap away. In a hurry? <strong>Long-press</strong> a song in the library for instant <strong>Play</strong>, <strong>Edit</strong>, and <strong>Add to Setlist</strong> actions. Inside a setlist, tapping a song row opens the same view with <strong>Play from Here</strong>, which starts the set at that song; the <strong>play button</strong> on each row does the same.</p>
       </div>
     </details>
 
@@ -687,7 +703,7 @@
     <details class="faq-item">
       <summary class="faq-q">Can I see which setlists a song is used in?</summary>
       <div class="faq-a">
-        <p><strong>Yes.</strong> Open any song from your library and scroll to the end of the read-only song view: an <strong>In Setlists</strong> section lists every setlist that contains the song, with its date, venue, and a lock badge for locked setlists.</p>
+        <p><strong>Yes.</strong> Open any song from your library and scroll to the end of the read-only song view: an <strong>In Setlists</strong> section lists every setlist that contains the song, with its date, venue, and a lock badge for locked setlists. Tap one to open it.</p>
       </div>
     </details>
 
@@ -751,7 +767,7 @@
     <details class="faq-item">
       <summary class="faq-q">Can I duplicate a setlist?</summary>
       <div class="faq-a">
-        <p><strong>Yes.</strong> Long-press a setlist in the Setlists tab and choose <strong>Save As…</strong> to create a full copy — handy when a new gig is mostly the same set with a few swaps. The same long-press menu also lets you <strong>Edit</strong> the setlist's details or <strong>Lock / Unlock</strong> it without opening it.</p>
+        <p><strong>Yes.</strong> Long-press a setlist in the Setlists tab and choose <strong>Duplicate</strong> to create a full copy — handy when a new gig is mostly the same set with a few swaps. The same long-press menu also has <strong>Edit Name, Venue &amp; Date</strong> and <strong>Lock Setlist / Unlock Setlist</strong>, without opening it.</p>
       </div>
     </details>
 
@@ -766,7 +782,7 @@
     <details class="faq-item">
       <summary class="faq-q">Can I share a setlist with my bandmates?</summary>
       <div class="faq-a">
-        <p>Yes — via export. Tap <strong>⊙ → Export Setlist</strong> to create a portable file with the setlist, all songs, audio, stems, and images. Share via AirDrop or Messages; your bandmate imports it into their Gig Songbook in one step — a review screen shows which songs are new to them and what a song they already have would change, before anything lands in their library.</p>
+        <p>Yes — via export. In the setlist, tap <strong>… → Export Setlist…</strong> to create a portable file with the setlist, all songs, audio, stems, and images. Share via AirDrop or Messages; your bandmate imports it into their Gig Songbook in one step — a review screen shows which songs are new to them and what a song they already have would change, before anything lands in their library.</p>
         <p>Real-time shared setlists (live updates for the whole band) are planned for a future update.</p>
       </div>
     </details>
@@ -780,7 +796,7 @@
     <details class="faq-item">
       <summary class="faq-q">Can I change songs and scroll with a MIDI pedal?</summary>
       <div class="faq-a">
-        <p><strong>Yes</strong> (with <strong>Pro</strong>, free for the first 7 days). In <strong>Settings → MIDI Control</strong>, tap <strong>Learn</strong> next to <em>Next Song</em>, <em>Previous Song</em>, <em>Scroll Down</em> or <em>Scroll Up</em> and press the pedal, key or button you want to use. In Performance and Rehearse it then changes songs, scrolls the lyrics a page at a time, or turns score pages. <strong>Program Change n</strong> opens song n+1 of the setlist.</p>
+        <p><strong>Yes</strong> (with <strong>Pro</strong>, free for the first 7 days). In <strong>Settings → MIDI Control</strong>, tap <strong>Learn</strong> next to <em>Next Song</em>, <em>Previous Song</em>, <em>Scroll Down</em> or <em>Scroll Up</em> and press the pedal, key or button you want to use. While a song or a set plays, it then changes songs, scrolls the lyrics a page at a time, or turns score pages. <strong>Program Change n</strong> opens song n+1 of the setlist.</p>
         <p>USB and network MIDI devices connect on their own; Bluetooth MIDI pedals pair on the same screen. The Loopy Pro plugin follows the same settings.</p>
       </div>
     </details>
@@ -837,7 +853,7 @@
     <details class="faq-item">
       <summary class="faq-q">Does Gig Songbook show chord charts during performance?</summary>
       <div class="faq-a">
-        <p><strong>Yes.</strong> In Performance or Rehearse mode, open the chord panel to see <strong>chord charts</strong> for every chord in the current song. Toggle between <strong>Guitar</strong> and <strong>Piano</strong>; tap any chord for a larger view with every voicing at once — guitar shows the standard shapes spread across the neck (open, barre, and mid-neck positions), piano shows root position plus inversions. Charts render on-device — no internet required.</p>
+        <p><strong>Yes.</strong> While you play a song or a set, tap <strong>Chords</strong> in the top bar to see <strong>chord charts</strong> for every chord in the current song. Toggle between <strong>Guitar</strong> and <strong>Piano</strong>; tap any chord for a larger view with every voicing at once — guitar shows the standard shapes spread across the neck (open, barre, and mid-neck positions), piano shows root position plus inversions. Charts render on-device — no internet required.</p>
       </div>
     </details>
 
@@ -852,6 +868,14 @@
       <summary class="faq-q">Can I transpose a song, and is it remembered?</summary>
       <div class="faq-a">
         <p><strong>Yes</strong> (with <strong>Pro</strong>, free for the first 7 days). Use the − / + control on the performance screen to shift every chord up or down — lyrics never change. The transposition is saved automatically <strong>per song</strong>, and <strong>per song within a setlist</strong>, where the setlist value takes priority. So the same song can sit at a different key in different setlists, and a small badge shows each song's transposition in your library and setlists. A locked setlist applies its saved transpositions automatically and disables editing.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-q">Can I import a song's chords from the web?</summary>
+      <div class="faq-a">
+        <p><strong>Yes</strong> (with <strong>Pro</strong>, free for the first 7 days). In <strong>Songs</strong>, tap <strong>+</strong> and choose <strong>Find Chords Online</strong>, search for a song, open its chords and tap <strong>Import</strong>. The song comes in with title and artist, the <strong>chords over the words</strong> and section names like [Chorus] — ready to transpose, with chord diagrams. Notes, tabs and comments from the page are left out.</p>
+        <p>Nothing is read from the page until you tap Import, and you check the song before saving it. Choose which chord sources are listed in <strong>Settings → Chord Sites</strong>.</p>
       </div>
     </details>
 
@@ -877,7 +901,7 @@
     <details class="faq-item">
       <summary class="faq-q">How do I remove vocals from a song?</summary>
       <div class="faq-a">
-        <p>Attach an audio file to the song, then run <strong>stem separation</strong> from the song editor, Rehearse, or Performance mode:</p>
+        <p>Attach an audio file to the song, then run <strong>stem separation</strong> from the song editor or while you play the song:</p>
         <ul style="margin: 10px 0 0 20px; display:flex; flex-direction:column; gap:6px; font-size:0.9rem; color:var(--secondary);">
           <li><strong style="color:var(--text);">2 stems</strong> — Vocals + Instrumental (quickest way to <strong>remove vocals</strong>)</li>
           <li><strong style="color:var(--text);">4 stems</strong> — Drums, Bass, Other, Vocals (mute any combination in the mixer)</li>
@@ -890,7 +914,7 @@
     <details class="faq-item">
       <summary class="faq-q">Does Gig Songbook support 6-stem separation with guitar and piano?</summary>
       <div class="faq-a">
-        <p>Each layout is separate — a song exported as 6 stems is played as 6 stems, because its "other" track has guitar and piano taken out of it; the app offers only the layouts you have exported for that song, and you can export another one at any time.</p>
+        <p>Each layout is separate — a song separated into 6 stems is played as 6 stems, because its "other" track has guitar and piano taken out of it; the app offers only the layouts you have saved for that song, and you can separate another one at any time.</p>
         <p>Yes. Alongside 2-stem and 4-stem, the <strong>6-stem</strong> layout splits a track into Drums, Bass, Other, Vocals, <strong>Guitar</strong>, and <strong>Piano</strong> — handy for isolating a guitar or piano part to learn it, or muting it to make room to practice your own. It uses a separate on-device AI model (about 123 MB, downloaded the first time you use it) and supports the same realtime playback, mixer, and offline export as the other layouts, on the same devices.</p>
       </div>
     </details>
@@ -904,9 +928,9 @@
     </details>
 
     <details class="faq-item">
-      <summary class="faq-q">Do my exported stems stay in sync when I play them back?</summary>
+      <summary class="faq-q">Do my saved stems stay in sync when I play them back?</summary>
       <div class="faq-a">
-        <p><strong>Yes.</strong> Once stems are saved to disk (Export Stems or Save Realtime Stems), playback mixes them into a single timeline so the parts stay locked together — including after you quit the app and open the song again. Realtime separation (while the AI is still streaming) keeps each stem on its own player and starts them together; if something still sounds soft or smeared, that is usually the separation itself, not the player drifting apart.</p>
+        <p><strong>Yes.</strong> Once stems are saved to disk (Separate Stems or Save Realtime Stems), playback mixes them into a single timeline so the parts stay locked together — including after you quit the app and open the song again. Realtime separation (while the AI is still streaming) keeps each stem on its own player and starts them together; if something still sounds soft or smeared, that is usually the separation itself, not the player drifting apart.</p>
       </div>
     </details>
 
@@ -932,7 +956,7 @@
     <details class="faq-item">
       <summary class="faq-q">What audio formats can I import?</summary>
       <div class="faq-a">
-        <p>Gig Songbook accepts <strong>MP3, M4A, AAC, WAV, FLAC, OGG, AIFF, CAF</strong>, and any other audio format recognised by iOS. Import via <em>Files</em> or <em>iCloud Drive</em> in the song editor, or use <em>Import Audio Files</em> (Pro) for bulk import with metadata detection.</p>
+        <p>Gig Songbook accepts <strong>MP3, M4A, AAC, WAV, FLAC, OGG, AIFF, CAF</strong>, and any other audio format recognised by iOS. Import via <em>Files</em> or <em>iCloud Drive</em> in the song editor, or use <em>+ → Import Audio…</em> in the Songs tab (Pro) for bulk import with metadata detection.</p>
       </div>
     </details>
 
@@ -947,7 +971,7 @@
     <details class="faq-item">
       <summary class="faq-q">Can I import multiple audio files at once?</summary>
       <div class="faq-a">
-        <p>Yes — with <strong>Pro</strong>. Tap <strong>⊙ → Import Audio Files</strong> in the Songs tab to select multiple files or an entire folder at once. Each track is detected, tagged, and shown in a review screen before any songs are created. You can edit titles and artists, run Shazam on unrecognised tracks, and confirm in one tap.</p>
+        <p>Yes — with <strong>Pro</strong>. Tap <strong>+ → Import Audio…</strong> in the Songs tab to select several files at once. Each track is detected, tagged, and shown in a review screen before any songs are created. You can edit titles and artists, run Shazam on unrecognised tracks, and confirm in one tap.</p>
       </div>
     </details>
   </section>
@@ -1174,7 +1198,7 @@
     <details class="faq-item">
       <summary class="faq-q">What is the 7-day free trial?</summary>
       <div class="faq-a">
-        <p>Every new install gets <strong>7 days of every Pro feature</strong> with no purchase required: full stem separation (remove vocals, 4-stem and 6-stem mixing), the practice tools, chord transposition, the Online Song Catalog, import &amp; export, and the Loopy Pro plugin. The window starts on first launch, and Settings shows the day it ends. After it expires, Pro is needed for these features — including generating new stems.</p>
+        <p>Every new install gets <strong>7 days of every Pro feature</strong> with no purchase required: full stem separation (remove vocals, 4-stem and 6-stem mixing), the practice tools, chord transposition, the Online Song Catalog, Find Chords Online, import &amp; export, and the Loopy Pro plugin. The window starts on first launch, and Settings shows the day it ends. After it expires, Pro is needed for these features — including generating new stems.</p>
         <p>Stems you already separated before the trial ends continue to play back without Pro. See also <a href="#remove-vocals">Remove Vocals</a>.</p>
       </div>
     </details>
@@ -1203,6 +1227,13 @@
     </details>
 
     <details class="faq-item">
+      <summary class="faq-q">Why does my iPhone get warm during realtime stem separation?</summary>
+      <div class="faq-a">
+        <p><strong>Some warmth is normal</strong> — realtime stems run an on-device AI model while the song plays. From version <strong>1.4.2</strong> the app eases off when enough audio is already buffered, and when iOS reports the device is warm or Low Power Mode is on, so it does not keep the processor at full power for the whole song. A short warm-up while separation catches up is still expected. If you want cooler playback afterwards, use <strong>Separate Stems</strong> (or Save Realtime Stems) once — later plays use the saved files with no live AI work.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
       <summary class="faq-q">Do my separated stems sync to my other devices?</summary>
       <div class="faq-a">
         <p><strong>Yes.</strong> Saved stems are part of your library and sync through your <strong>private iCloud container</strong>, just like your songs and audio files — nothing goes through our servers. On another device (or after reinstalling), the player shows a <strong>"Downloading stems…"</strong> badge while iCloud fetches the files; stalled downloads are restarted automatically, and playback switches to the stems the moment they've arrived — no need to run the separation again.</p>
@@ -1214,7 +1245,7 @@
       <summary class="faq-q">Which devices support real-time stem playback?</summary>
       <div class="faq-a">
         <p><strong>Real-time playback</strong> (stems play as the song plays, no export step): <strong>iPhone 14 Pro and newer</strong>, iPad M1 generation and newer.</p>
-        <p><strong>Offline export</strong> (separate the stems first, then play): all supported iPhones and iPads running iOS 17+. On older devices the player bar shows an <em>Export Stems</em> button — tap it once and stems are saved for instant playback from then on.</p>
+        <p><strong>Saved stems</strong> (separate the stems first, then play): all supported iPhones and iPads running iOS 17+. On older devices the player bar shows a <em>Separate Stems</em> button — tap it once and stems are saved for instant playback from then on.</p>
         <p><strong>Model quality:</strong> iPhone 14 Pro and newer and iPad M1+ run the full-quality (~75 MB) model on the GPU. <strong>iPhone 12 and newer use that same full-quality model — also GPU-accelerated — for their offline (exported) stems</strong>, even though they don't do realtime playback. Only iPhone 11 / SE 2 and earlier and pre-M1 iPads use the lighter ~54 MB model on CPU. The <strong>6-stem</strong> layout (Drums, Bass, Other, Vocals, Guitar, Piano) uses its own separate ~123 MB model, downloaded independently on first use, and follows the same realtime-vs-offline device support as the 2- and 4-stem layouts.</p>
 
         <table class="source-table" style="margin-top:16px">
@@ -1258,7 +1289,7 @@
     <details class="faq-item">
       <summary class="faq-q">What do I get with Pro?</summary>
       <div class="faq-a">
-        <p>Every Pro feature is free for the first <strong>7 days</strong> after install. Pro then unlocks for good: <strong>live chord transposition</strong>, <strong>stem separation &amp; mixer</strong>, <strong>practice tools (tempo, pitch &amp; A-B loop)</strong>, the <strong>Loopy Pro plugin (AUv3)</strong>, <strong>Online Song Catalog</strong>, <strong>bulk audio import with review</strong>, <strong>improved TXT/PDF/MD import</strong>, <strong>Import PDF Score</strong>, and <strong>export songs &amp; setlists</strong> as portable JSON backups.</p>
+        <p>Every Pro feature is free for the first <strong>7 days</strong> after install. Pro then unlocks for good: <strong>live chord transposition</strong>, <strong>stem separation &amp; mixer</strong>, <strong>practice tools (tempo, pitch &amp; A-B loop)</strong>, the <strong>Loopy Pro plugin (AUv3)</strong>, <strong>Online Song Catalog</strong>, <strong>Find Chords Online</strong>, <strong>bulk audio import with review</strong>, <strong>improved TXT/PDF/MD import</strong>, <strong>Import PDF Score</strong>, and <strong>export songs &amp; setlists</strong> as portable JSON backups.</p>
         <p>Everything else — unlimited songs, setlists, audio tracks, chord diagrams, lyrics sync, performance mode, iCloud sync — is free.</p>
       </div>
     </details>
@@ -1287,8 +1318,8 @@
       <div class="faq-a">
         <p>All requests are <strong>user-initiated</strong> and send no personal data:</p>
         <ul style="margin: 10px 0 0 20px; display:flex; flex-direction:column; gap:6px; font-size:0.9rem; color:var(--secondary);">
-          <li><strong style="color:var(--text);">Fetch Lyrics button</strong> — sends song title and artist to api.lyrics.ovh and lrclib.net</li>
           <li><strong style="color:var(--text);">Online Song Catalog</strong> — sends a search query to lrclib.net</li>
+          <li><strong style="color:var(--text);">Find Chords Online</strong> — opens the chord site you chose in an in-app browser with your search; the page text is read only when you tap Import</li>
           <li><strong style="color:var(--text);">Auto Sync via Shazam</strong> — records a short audio sample, sends it to Apple Shazam, then fetches timed lyrics from lrclib.net</li>
           <li><strong style="color:var(--text);">Attaching an audio file</strong> — if title/artist are missing, may use Shazam to identify the track</li>
         </ul>

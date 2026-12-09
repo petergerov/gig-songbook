@@ -3,48 +3,80 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gig Songbook — Songbook & Setlist App for Live Music</title>
-  <meta name="description" content="iOS songbook & setlist app for live musicians: build setlists, read chord charts on stage, remove vocals with on-device stem separation. Every Pro feature free for 7 days.">
-  <meta name="keywords" content="chordpro,lyrics,teleprompter,transpose,backing,track,maker,karaoke,acapella,leadsheet,performance" />
+  <title>Gig Songbook — Songbook &amp; Setlist App for iPhone and iPad</title>
+  <meta name="description" content="Songbook and setlist app for iPhone and iPad: chord charts on stage, setlists with gig timing, chord import, and on-device stem separation to remove vocals." />
+  <meta name="keywords" content="songbook app, setlist app, chord charts, lyrics and chords, transpose chords, remove vocals, stem separation, MIDI pedal, Loopy Pro, gig app, iPad songbook" />
   <meta name="theme-color" content="#ffffff" />
-  <link rel="canonical" href="https://gigsongbook.com">
+  <link rel="canonical" href="https://gigsongbook.com/" />
+  <link rel="icon" type="image/png" href="/AppIcon.png" />
+  <link rel="apple-touch-icon" href="/AppIcon.png" />
+  <meta name="apple-itunes-app" content="app-id=6761431533" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://gigsongbook.com" />
+  <meta property="og:site_name" content="Gig Songbook" />
+  <meta property="og:url" content="https://gigsongbook.com/" />
   <meta property="og:title" content="Gig Songbook — Songbook, Setlists, Chord Charts &amp; Stem Separation" />
-  <meta property="og:description" content="iOS songbook and setlist app: chord charts on stage, remove vocals with on-device stem separation, offline-first." />
+  <meta property="og:description" content="Songbook and setlist app for iPhone and iPad: chord charts on stage, chord import, and on-device stem separation to remove vocals. Offline-first, no account." />
   <meta property="og:image" content="https://gigsongbook.com/AppIcon.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="1024" />
+  <meta property="og:image:alt" content="Gig Songbook app icon" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Gig Songbook — Songbook &amp; Setlist App" />
-  <meta name="twitter:description" content="Setlists, chord charts, and on-device stem separation to remove vocals — built for live musicians." />
+  <meta name="twitter:description" content="Setlists, chord charts, chord import and on-device stem separation to remove vocals — built for live musicians." />
   <link rel="preload" as="image" href="images/app/perform.webp" type="image/webp" />
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Gig Songbook",
-    "applicationCategory": "MusicApplication",
-    "operatingSystem": "iOS",
-    "description": "Songbook and setlist app for live musicians with chord charts, lyrics, and on-device stem separation to remove vocals.",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "EUR"
-    },
-    "downloadUrl": "https://apps.apple.com/gb/app/gig-songbook/id6761431533",
-    "screenshot": [
-      "https://gigsongbook.com/images/store/iphone-01-perform.webp",
-      "https://gigsongbook.com/images/store/iphone-03-stems.webp",
-      "https://gigsongbook.com/images/store/ipad-04-scores.webp"
-    ],
-    "featureList": [
-      "Songbook with lyrics and chords",
-      "Setlist manager with locking and export",
-      "Setlist sections and gig timing",
-      "Chord charts — guitar and piano",
-      "Remove vocals via stem separation",
-      "On-device stem separation and mixer — 2, 4, or 6 stems (+ guitar, piano), each on its own waveform",
-      "Practice tools — tempo slow-downer, pitch shift and A-B loop"
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://gigsongbook.com/#app",
+        "name": "Gig Songbook",
+        "url": "https://gigsongbook.com/",
+        "image": "https://gigsongbook.com/AppIcon.png",
+        "applicationCategory": "MusicApplication",
+        "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
+        "description": "Songbook and setlist app for iPhone and iPad: lyrics and chord charts on stage, setlists with gig timing, chord import, and on-device stem separation to remove vocals.",
+        "author": { "@type": "Person", "name": "Petar Gerov" },
+        "offers": [
+          { "@type": "Offer", "name": "Gig Songbook", "price": "0", "priceCurrency": "EUR" },
+          { "@type": "Offer", "name": "Gig Songbook Pro (one-time in-app purchase)", "price": "17.99", "priceCurrency": "EUR" }
+        ],
+        "downloadUrl": "https://apps.apple.com/gb/app/gig-songbook/id6761431533",
+        "installUrl": "https://apps.apple.com/gb/app/gig-songbook/id6761431533",
+        "sameAs": [
+          "https://apps.apple.com/gb/app/gig-songbook/id6761431533",
+          "https://www.youtube.com/@GigSongbook"
+        ],
+        "screenshot": [
+          "https://gigsongbook.com/images/store/iphone-01-perform.webp",
+          "https://gigsongbook.com/images/store/iphone-02-setlist.webp",
+          "https://gigsongbook.com/images/store/iphone-03-stems.webp",
+          "https://gigsongbook.com/images/store/iphone-05-chords.webp",
+          "https://gigsongbook.com/images/store/ipad-04-scores.webp"
+        ],
+        "featureList": [
+          "Songbook with lyrics and chords",
+          "Setlist manager with sections, gig timing and locking",
+          "Chord charts for guitar and piano",
+          "Live chord transposition",
+          "Find Chords Online: import a song's chords from the web",
+          "Online Song Catalog for lyrics",
+          "Synced lyrics with Shazam and hands-free auto-scroll",
+          "Remove vocals with on-device stem separation (2, 4 or 6 stems)",
+          "Practice tools: slow-downer, pitch shift and A-B loop",
+          "MIDI pedal control and Loopy Pro AUv3 plugin",
+          "Offline-first with private iCloud sync"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://gigsongbook.com/#website",
+        "url": "https://gigsongbook.com/",
+        "name": "Gig Songbook",
+        "inLanguage": "en"
+      }
     ]
   }
   </script>
@@ -382,7 +414,7 @@
 <!-- NAV -->
 <nav>
   <div class="wrap">
-    <a class="logo" href="#">
+    <a class="logo" href="/">
       <img src="AppIcon.png" alt="" />
       Gig Songbook
     </a>
@@ -454,7 +486,7 @@
           <li><b>Sections</b> like Set 1, Break and Encore, each with its own song count and length.</li>
           <li><b>A gig clock</b> shows the section, time left, and whether you run over or ahead.</li>
           <li><b>Locked setlists</b> keep every song's stem mix, exactly as you set it up.</li>
-          <li><b>Save As…</b> turns this set into the start of the next one.</li>
+          <li><b>Duplicate</b> turns this set into the start of the next one.</li>
         </ul>
       </div>
       <div class="visual reveal">
@@ -510,9 +542,10 @@
       <div class="copy reveal">
         <span class="eyebrow">Library</span>
         <h2>Every song you play, found in a second.</h2>
-        <p class="lead">Search, filter by artist and label, sort A–Z or by what changed last. Bring songs in from the Online Song Catalog, Apple Notes, text and PDF files, or audio files that fill in their own details.</p>
+        <p class="lead">Search, filter by artist and label, sort A–Z or by what changed last. Bring songs in from the Online Song Catalog, chords found online, Apple Notes, text and PDF files, or audio files that fill in their own details.</p>
         <ul class="checks">
           <li><b>Multi-filter</b> by artists and labels at once.</li>
+          <li><b>Find Chords Online</b> <span class="tag tag-pro">Pro</span> — import a song's chords over the words, ready to transpose.</li>
           <li><b>Paste as New Song</b> — copied lyrics become a song in one tap.</li>
           <li><b>Undo a delete</b> for 7 seconds, back into every setlist.</li>
           <li><b>Offline-first</b> — every recording, page and stem kept on each device, with private iCloud sync.</li>
@@ -598,7 +631,7 @@
         <div class="step-num">01</div>
         <span class="step-icon">🎵</span>
         <h3>Add your songs</h3>
-        <p>Load the <strong>demo setlist</strong> to explore right away, type lyrics and chords, search the <strong>Online Song Catalog</strong>, or import <strong>.txt</strong>, <strong>.md</strong>, <strong>.pdf</strong> files and multi-page <strong>PDF scores</strong>.</p>
+        <p>Load the <strong>demo setlist</strong> to explore right away, type lyrics and chords, search the <strong>Online Song Catalog</strong>, import chords with <strong>Find Chords Online</strong>, or import <strong>.txt</strong>, <strong>.md</strong>, <strong>.pdf</strong> files and multi-page <strong>PDF scores</strong>.</p>
       </div>
       <div class="step reveal">
         <div class="step-num">02</div>
@@ -610,7 +643,7 @@
         <div class="step-num">03</div>
         <span class="step-icon">🎤</span>
         <h3>Rehearse &amp; perform</h3>
-        <p>Practice in <em>Rehearse</em> with a seekable player and song browser. Hit <em>Play Set</em> for full-screen performance with audio controls, a song picker and <strong>live chord transposition</strong> with <strong>Pro</strong>.</p>
+        <p>Practice any song full screen with <em>Play</em> — a seekable player and a song browser. Hit <em>Play Set</em> for full-screen performance with audio controls, a song picker and <strong>live chord transposition</strong> with <strong>Pro</strong>.</p>
       </div>
     </div>
   </div>
@@ -628,7 +661,7 @@
       <div class="group reveal">
         <h3>On stage</h3>
         <div class="item"><span class="icon">🌑</span><div><h4>Performance Mode</h4><p>A dark full-screen view; tap to show the bars, and a close button always stays in reach.</p></div></div>
-        <div class="item"><span class="icon">🎙️</span><div><h4>Rehearse Mode</h4><p>Practice full screen with a searchable sidebar and the same filters as your library.</p></div></div>
+        <div class="item"><span class="icon">🎙️</span><div><h4>Practice From Your Library</h4><p><em>Play All</em> — or <em>Play 12</em> when you've filtered — plays full screen with a searchable sidebar and the same filters as your library.</p></div></div>
         <div class="item"><span class="icon">🎤</span><div><h4>Lyrics Sync — Auto &amp; Manual</h4><p>Shazam finds timed lyrics in seconds, or tap along for originals and live recordings.</p></div></div>
         <div class="item"><span class="icon">📜</span><div><h4>Hands-free Auto-Scroll</h4><p>The sheet scrolls over the song's duration or paced by its BPM; change the speed live.</p></div></div>
         <div class="item"><span class="icon">🎸</span><div><h4>Chord Transposition <span class="tag tag-pro">Pro</span></h4><p>Transpose live, remembered per song and per setlist, shown as a badge.</p></div></div>
@@ -646,8 +679,8 @@
       </div>
       <div class="group reveal">
         <h3>Setlists &amp; audio</h3>
-        <div class="item"><span class="icon">➕</span><div><h4>Add to Setlist, fast</h4><p>Swipe or long-press a song to drop it into one or several setlists at once.</p></div></div>
-        <div class="item"><span class="icon">🗂️</span><div><h4>Duplicate &amp; Reuse Setlists</h4><p>Edit, Save As… or lock a setlist right from the list.</p></div></div>
+        <div class="item"><span class="icon">➕</span><div><h4>Add to Setlist, fast</h4><p>Tap <em>Add to Setlist</em> on a song — or swipe or long-press it — to drop it into one or several setlists at once.</p></div></div>
+        <div class="item"><span class="icon">🗂️</span><div><h4>Duplicate &amp; Reuse Setlists</h4><p>Edit, duplicate or lock a setlist right from the list.</p></div></div>
         <div class="item"><span class="icon">↩️</span><div><h4>Undo a Delete</h4><p>A 7-second undo brings a song back, into every setlist it was in.</p></div></div>
         <div class="item"><span class="icon">🎵</span><div><h4>Audio Tracks</h4><p>A recording or backing track from Files, iCloud Drive or your Music Library (non-DRM).</p></div></div>
         <div class="item"><span class="icon">🐢</span><div><h4>Practice Tools <span class="tag tag-trial">7 days free</span></h4><p>Slow down without changing pitch, shift the key, loop A–B right on the seek bar.</p></div></div>
@@ -655,8 +688,9 @@
       <div class="group reveal">
         <h3>Import &amp; export</h3>
         <div class="item"><span class="icon">🌐</span><div><h4>Online Song Catalog <span class="tag tag-pro">Pro</span></h4><p>Search by title or artist and import several songs at once, lyrics included.</p></div></div>
-        <div class="item"><span class="icon">🎧</span><div><h4>Import Audio Files <span class="tag tag-pro">Pro</span></h4><p>MP3, M4A, WAV, FLAC and more; details read from the file, unknown tracks via Shazam.</p></div></div>
-        <div class="item"><span class="icon">📄</span><div><h4>Import TXT / PDF / MD <span class="tag tag-pro">Pro</span></h4><p>Review several files, edit details, then overwrite or skip duplicates.</p></div></div>
+        <div class="item"><span class="icon">🎸</span><div><h4>Find Chords Online <span class="tag tag-pro">Pro</span></h4><p>Search for a song, open its chords and tap Import: title, artist, chords over the words and sections like [Chorus].</p></div></div>
+        <div class="item"><span class="icon">🎧</span><div><h4>Import Audio <span class="tag tag-pro">Pro</span></h4><p>MP3, M4A, WAV, FLAC and more; details read from the file, unknown tracks via Shazam.</p></div></div>
+        <div class="item"><span class="icon">📄</span><div><h4>Import Lyrics (TXT / PDF / MD) <span class="tag tag-pro">Pro</span></h4><p>Review several files, edit details, then overwrite or skip duplicates.</p></div></div>
         <div class="item"><span class="icon">📚</span><div><h4>Import PDF Score <span class="tag tag-pro">Pro</span></h4><p>PDF scores become swipeable song pages, previewed before import.</p></div></div>
         <div class="item"><span class="icon">📝</span><div><h4>Import from Notes</h4><p>Share an Apple Notes note to the app and it arrives parsed in your library.</p></div></div>
       </div>
@@ -696,18 +730,17 @@
         <div class="desc">Everything you need to get started.</div>
         <ul>
           <li>Unlimited songs &amp; setlists</li>
-          <li>Performance &amp; Rehearse mode</li>
+          <li>Full-screen performance &amp; practice</li>
           <li>Audio tracks with seek bar</li>
           <li>Multi-filter (artist, label)</li>
           <li>Setlist locking</li>
-          <li>Lyrics auto-fetch</li>
           <li>Lyrics sync (Auto &amp; Manual Tap)</li>
           <li>Chord charts (guitar &amp; piano)</li>
           <li>Song images (scores, parts, charts)</li>
           <li>Every Pro feature for 7 days</li>
           <li class="no">Stem separation &amp; practice tools after 7 days</li>
           <li class="no">Chord transposition after 7 days</li>
-          <li class="no">Online Song Catalog after 7 days</li>
+          <li class="no">Online Song Catalog &amp; Find Chords Online after 7 days</li>
           <li class="no">Import / Export after 7 days</li>
           <li class="no">MIDI pedals &amp; Loopy Pro plugin after 7 days</li>
         </ul>
@@ -724,6 +757,7 @@
           <li>Practice tools — tempo, pitch &amp; A-B loop</li>
           <li>Live chord transposition</li>
           <li>Online Song Catalog</li>
+          <li>Find Chords Online — import chords from the web</li>
           <li>Improved TXT / PDF / MD import review flow</li>
           <li>Import PDF Score workflow (multi-page score import)</li>
           <li>Import audio files with review + Shazam resolve</li>
@@ -753,7 +787,7 @@
 <!-- FOOTER -->
 <footer>
   <div class="wrap">
-    <a class="logo" href="#">
+    <a class="logo" href="/">
       <img src="AppIcon.png" alt="" />
       Gig Songbook
     </a>

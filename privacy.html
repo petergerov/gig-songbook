@@ -125,7 +125,7 @@
 
   <header>
     <div class="wrap">
-      <span class="eyebrow">Last updated October 2026</span>
+      <span class="eyebrow">Last updated December 2026</span>
       <h1>Your music stays yours.</h1>
       <p class="lead">Gig Songbook does not collect, store, transmit, sell, or share your personal data.</p>
     </div>
@@ -153,12 +153,14 @@
         <h2>Third-party services</h2>
         <p>Gig Songbook does not use analytics, advertising SDKs, third-party crash reporting, or behavioral tracking. The following network requests happen only when you ask for the related feature:</p>
         <div class="requests">
-          <div class="request"><strong>Lyrics lookup</strong><span>Sends the song title and artist to api.lyrics.ovh or lrclib.net.</span></div>
           <div class="request"><strong>Online Song Catalog</strong><span>Sends the search query to lrclib.net.</span></div>
-          <div class="request"><strong>Auto Sync via Shazam</strong><span>Sends a short audio sample to Apple Shazam, then requests timed lyrics.</span></div>
-          <div class="request"><strong>Chord diagrams</strong><span>Requests the chord symbol from a public GitHub repository.</span></div>
+          <div class="request"><strong>Song identification</strong><span>Auto Sync via Shazam, attaching an audio file without title or artist, or Resolve via Shazam when importing audio: sends a short audio fingerprint to Apple Shazam, then requests timed lyrics from lrclib.net.</span></div>
+          <div class="request"><strong>Find Chords Online</strong><span>Opens the chord site you chose in Settings → Chord Sites with your search, in an in-app browser.</span></div>
+          <div class="request"><strong>Stem model &amp; demo setlist</strong><span>Downloaded once from a public GitHub repository; nothing is sent.</span></div>
+          <div class="request"><strong>Send Feedback</strong><span>Posts what you write, plus app version, device model and iOS version, as an issue in the app’s public GitHub repository — visible to anyone.</span></div>
         </div>
-        <p style="margin-top:16px">These requests do not include your name, email, location, device ID, or other personal information.</p>
+        <p style="margin-top:16px">These requests do not include your name, email, location, device ID, or other personal information. Feedback is public: don’t put personal details into it. Chord diagrams are drawn on your device without a network request.</p>
+        <p>In Find Chords Online, the site you visit receives what any website receives from a browser (such as your IP address and its own cookies), and its own privacy policy applies. Requests to ad networks and trackers are blocked in this browser. The app reads a page’s text only when you tap Import.</p>
       </section>
 
       <section>
